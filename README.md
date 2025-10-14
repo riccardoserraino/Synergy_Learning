@@ -1,6 +1,6 @@
 # Muscle Synergy Analysis of Hand Motion Using sEMG and Optical Tracking
 ## Overview
-This project presents a modality framework for analyzing human hand motion using Surface Electromyography (sEMG), to capture and analyze muscular activity.
+This project presents a framework for analyzing human hand motion using Surface Electromyography (sEMG), to capture and analyze muscular activity.
 
 The extraction of muscular synergies happens through unsupervised learning methods, both linear such as NMF (Sparse and Classical) and PCA and unlinear techniques such Autoencoders.
 
