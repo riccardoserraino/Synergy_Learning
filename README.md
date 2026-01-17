@@ -11,11 +11,11 @@ Applications include rehabilitation, prosthetics, human–robot interaction.
 
 
 ## Project Structure - Code
-- analyzer : folder containing scripts to better understand the main mathematical concepts (folded in classes) used such as Autoencoders, NMF (Classical and Sparse), PCA, Loader auxiliary functions, Error auxiliary function.
-- config : file that contains all all the needed libraries and yaml configuration for project.
-- datasets : folder containing the data used for the analysis (pinch, ulnar, power).
-- helper : folder containing all the functions personally created for making the main scripts and analyzer classes easier to understand.
-- tests : folder containing tests for synergy extrction based on all the different approaches presented.
+- *analyzer* : folder containing scripts to better understand the main mathematical concepts (folded in classes) used such as Autoencoders, NMF (Classical and Sparse), PCA, Loader auxiliary functions, Error auxiliary function.
+- *config* : file that contains all all the needed libraries and yaml configuration for project.
+- *datasets* : folder containing the data used for the analysis (pinch, ulnar, power).
+- *helper* : folder containing all the functions personally created for making the main scripts and analyzer classes easier to understand.
+- *tests* : folder containing tests for synergy extrction based on all the different approaches presented.
 
 
 
