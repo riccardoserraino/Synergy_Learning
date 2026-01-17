@@ -2,7 +2,7 @@
 ## Overview
 This project presents a framework for analyzing human hand motion using Surface Electromyography (sEMG), to capture and analyze muscular activity.
 
-The extraction of muscular synergies happens through unsupervised learning methods, both linear such as NMF (Sparse and Classical) and PCA and unlinear techniques such Autoencoders.
+The extraction of muscular synergies happens through unsupervised learning methods, both linear such as NMF (Sparse and Classical) and PCA and nonlinear techniques such Autoencoders.
 
 Applications include rehabilitation, prosthetics, human–robot interaction.
 
